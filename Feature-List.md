@@ -4,9 +4,9 @@ I intend to use this list for validation of each new Engine release and each new
 
 ## Connect to Source Control
 - initialize a new Git local repository ('git init') to manage your UE4 Game Project
-- add .uproject file, Config/, Content/, Sources/ and .gititgnore to source control
-- can optionnaly create an appropriate .gitignore file as part of initialization
-- can optionnaly make the initial commit asynchronously, with a custom multiline message
+- add .uproject file, Config/, Content/, Sources/ and .gitignore to source control
+- can optionally create an appropriate .gitignore file as part of initialization
+- can optionally make the initial commit asynchronously, with a custom multi-line message
 
 ## Daily workflow
 - show current branch name in status text
