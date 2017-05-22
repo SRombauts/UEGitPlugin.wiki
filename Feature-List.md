@@ -14,7 +14,7 @@ I intend to use this list for validation of each new Engine release and each new
 - show history of a file
 - visual diff of a blueprint against depot or between previous versions of a file
 - add, delete, rename a file
-- checkin/commit a file (cannot handle atomically more than 20 files)
+- checkin/commit a file (cannot handle atomically more than 50 files)
 - revert modifications of a file (works best with Editor's Content Hot-Reload enabled)
 - Sync to Pull the current branch if there is no local modified files
 
